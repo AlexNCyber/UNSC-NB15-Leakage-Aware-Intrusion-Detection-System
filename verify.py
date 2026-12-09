@@ -1,10 +1,9 @@
 """Independent checks on the pipeline. Run: python verify.py"""
-import sys
 import numpy as np, pandas as pd
 from sklearn.metrics import f1_score, recall_score, precision_score, confusion_matrix
 from ids_lib import *
 
-train, test = load_official(sys.argv[1] if len(sys.argv) > 1 else "data")
+train, test = load_official()
 F = all_feats(train)
 ok = True
 def check(name, cond, extra=""):
