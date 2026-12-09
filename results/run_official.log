@@ -1,0 +1,309 @@
+[      0s] === experiment A
+[      8s] A official             seed0 rf    f1=0.8844 auc=0.9790 (7s)
+[     12s] A official             seed0 xgb   f1=0.8915 auc=0.9832 (5s)
+[     15s] A official             seed0 lgbm  f1=0.8930 auc=0.9853 (3s)
+[     23s] A official             seed0 mlp   f1=0.8669 auc=0.9807 (8s)
+[     75s] A official             seed1 rf    f1=0.8936 auc=0.9787 (15s)
+[    240s] A official             seed1 xgb   f1=0.8898 auc=0.9833 (164s)
+[    470s] A official             seed1 lgbm  f1=0.8900 auc=0.9845 (230s)
+[    485s] A official             seed1 mlp   f1=0.8881 auc=0.9827 (15s)
+[    492s] A official             seed2 rf    f1=0.8866 auc=0.9777 (7s)
+[    498s] A official             seed2 xgb   f1=0.8902 auc=0.9827 (5s)
+[    501s] A official             seed2 lgbm  f1=0.8922 auc=0.9843 (3s)
+[    516s] A official             seed2 mlp   f1=0.8882 auc=0.9827 (15s)
+[    522s] A official_dedup       seed0 rf    f1=0.7777 auc=0.9625 (5s)
+[    525s] A official_dedup       seed0 xgb   f1=0.7936 auc=0.9659 (4s)
+[    528s] A official_dedup       seed0 lgbm  f1=0.7923 auc=0.9688 (2s)
+[    535s] A official_dedup       seed0 mlp   f1=0.7597 auc=0.9625 (7s)
+[    558s] A official_dedup       seed1 rf    f1=0.7912 auc=0.9617 (6s)
+[    561s] A official_dedup       seed1 xgb   f1=0.7965 auc=0.9662 (4s)
+[    564s] A official_dedup       seed1 lgbm  f1=0.8044 auc=0.9684 (3s)
+[    571s] A official_dedup       seed1 mlp   f1=0.7934 auc=0.9635 (7s)
+[    577s] A official_dedup       seed2 rf    f1=0.7959 auc=0.9612 (5s)
+[    580s] A official_dedup       seed2 xgb   f1=0.8042 auc=0.9655 (3s)
+[    582s] A official_dedup       seed2 lgbm  f1=0.8058 auc=0.9683 (2s)
+[    590s] A official_dedup       seed2 mlp   f1=0.7803 auc=0.9605 (8s)
+[    599s] A pooled_random        seed0 rf    f1=0.9593 auc=0.9912 (9s)
+[    604s] A pooled_random        seed0 xgb   f1=0.9589 auc=0.9918 (5s)
+[    607s] A pooled_random        seed0 lgbm  f1=0.9596 auc=0.9920 (3s)
+[    620s] A pooled_random        seed0 mlp   f1=0.9511 auc=0.9886 (13s)
+[    658s] A pooled_random        seed1 rf    f1=0.9587 auc=0.9911 (9s)
+[    664s] A pooled_random        seed1 xgb   f1=0.9595 auc=0.9920 (6s)
+[    667s] A pooled_random        seed1 lgbm  f1=0.9596 auc=0.9919 (3s)
+[    677s] A pooled_random        seed1 mlp   f1=0.9503 auc=0.9882 (10s)
+[    686s] A pooled_random        seed2 rf    f1=0.9597 auc=0.9914 (8s)
+[    690s] A pooled_random        seed2 xgb   f1=0.9585 auc=0.9917 (4s)
+[    693s] A pooled_random        seed2 lgbm  f1=0.9591 auc=0.9918 (3s)
+[    708s] A pooled_random        seed2 mlp   f1=0.9510 auc=0.9886 (15s)
+[    714s] A pooled_random_dedup  seed0 rf    f1=0.9029 auc=0.9788 (6s)
+[    718s] A pooled_random_dedup  seed0 xgb   f1=0.9081 auc=0.9814 (3s)
+[    720s] A pooled_random_dedup  seed0 lgbm  f1=0.9073 auc=0.9812 (2s)
+[    727s] A pooled_random_dedup  seed0 mlp   f1=0.8940 auc=0.9757 (8s)
+[    734s] A pooled_random_dedup  seed1 rf    f1=0.9045 auc=0.9791 (6s)
+[    736s] A pooled_random_dedup  seed1 xgb   f1=0.9081 auc=0.9816 (2s)
+[    739s] A pooled_random_dedup  seed1 lgbm  f1=0.9085 auc=0.9818 (3s)
+[    747s] A pooled_random_dedup  seed1 mlp   f1=0.8937 auc=0.9762 (8s)
+[    754s] A pooled_random_dedup  seed2 rf    f1=0.9020 auc=0.9781 (7s)
+[    758s] A pooled_random_dedup  seed2 xgb   f1=0.9074 auc=0.9808 (4s)
+[    761s] A pooled_random_dedup  seed2 lgbm  f1=0.9063 auc=0.9808 (3s)
+[    769s] A pooled_random_dedup  seed2 mlp   f1=0.8939 auc=0.9755 (8s)
+[    769s] === experiment B
+[    773s] B all                  seed0 xgb  f1=0.7936 auc=0.9659
+[    780s] B all                  seed0 mlp  f1=0.7597 auc=0.9625
+[    781s] B all                  seed0 dt4  f1=0.7313 auc=0.9023
+[    785s] B no_ttl               seed0 xgb  f1=0.7930 auc=0.9623
+[    793s] B no_ttl               seed0 mlp  f1=0.7838 auc=0.9643
+[    793s] B no_ttl               seed0 dt4  f1=0.6965 auc=0.9148
+[    795s] B no_ct                seed0 xgb  f1=0.7891 auc=0.9621
+[    801s] B no_ct                seed0 mlp  f1=0.7493 auc=0.9468
+[    801s] B no_ct                seed0 dt4  f1=0.7151 auc=0.8949
+[    803s] B no_ttl_no_ct         seed0 xgb  f1=0.7979 auc=0.9599
+[    810s] B no_ttl_no_ct         seed0 mlp  f1=0.7611 auc=0.9467
+[    811s] B no_ttl_no_ct         seed0 dt4  f1=0.7268 auc=0.8929
+[    811s] B proto_service        seed0 xgb  f1=0.5310 auc=0.5303
+[    812s] B proto_service        seed0 mlp  f1=0.4949 auc=0.4208
+[    812s] B proto_service        seed0 dt4  f1=0.5300 auc=0.4494
+[    812s] B proto_service_state  seed0 xgb  f1=0.5300 auc=0.6093
+[    813s] B proto_service_state  seed0 mlp  f1=0.5819 auc=0.7271
+[    813s] B proto_service_state  seed0 dt4  f1=0.5322 auc=0.6612
+[    818s] B all                  seed1 xgb  f1=0.7965 auc=0.9662
+[    826s] B all                  seed1 mlp  f1=0.7934 auc=0.9635
+[    826s] B all                  seed1 dt4  f1=0.7313 auc=0.9024
+[    829s] B no_ttl               seed1 xgb  f1=0.7992 auc=0.9641
+[    837s] B no_ttl               seed1 mlp  f1=0.7792 auc=0.9570
+[    838s] B no_ttl               seed1 dt4  f1=0.6967 auc=0.9160
+[    839s] B no_ct                seed1 xgb  f1=0.7798 auc=0.9620
+[    847s] B no_ct                seed1 mlp  f1=0.7463 auc=0.9490
+[    847s] B no_ct                seed1 dt4  f1=0.7151 auc=0.8949
+[    849s] B no_ttl_no_ct         seed1 xgb  f1=0.7808 auc=0.9613
+[    854s] B no_ttl_no_ct         seed1 mlp  f1=0.7481 auc=0.9446
+[    854s] B no_ttl_no_ct         seed1 dt4  f1=0.7268 auc=0.8930
+[    854s] B proto_service        seed1 xgb  f1=0.1588 auc=0.5584
+[    856s] B proto_service        seed1 mlp  f1=0.4587 auc=0.5676
+[    856s] B proto_service        seed1 dt4  f1=0.1637 auc=0.5963
+[    856s] B proto_service_state  seed1 xgb  f1=0.5046 auc=0.6468
+[    858s] B proto_service_state  seed1 mlp  f1=0.3134 auc=0.6743
+[    858s] B proto_service_state  seed1 dt4  f1=0.5300 auc=0.6399
+[    861s] B all                  seed2 xgb  f1=0.8042 auc=0.9655
+[    869s] B all                  seed2 mlp  f1=0.7803 auc=0.9605
+[    869s] B all                  seed2 dt4  f1=0.7313 auc=0.9024
+[    872s] B no_ttl               seed2 xgb  f1=0.7878 auc=0.9630
+[    880s] B no_ttl               seed2 mlp  f1=0.7817 auc=0.9584
+[    880s] B no_ttl               seed2 dt4  f1=0.6986 auc=0.8869
+[    882s] B no_ct                seed2 xgb  f1=0.7837 auc=0.9625
+[    890s] B no_ct                seed2 mlp  f1=0.7566 auc=0.9501
+[    891s] B no_ct                seed2 dt4  f1=0.7151 auc=0.8949
+[    892s] B no_ttl_no_ct         seed2 xgb  f1=0.7919 auc=0.9607
+[    900s] B no_ttl_no_ct         seed2 mlp  f1=0.7427 auc=0.9453
+[    900s] B no_ttl_no_ct         seed2 dt4  f1=0.7421 auc=0.8389
+[    901s] B proto_service        seed2 xgb  f1=0.3759 auc=0.4122
+[    901s] B proto_service        seed2 mlp  f1=0.3748 auc=0.4126
+[    901s] B proto_service        seed2 dt4  f1=0.5300 auc=0.4209
+[    901s] B proto_service_state  seed2 xgb  f1=0.3941 auc=0.7192
+[    903s] B proto_service_state  seed2 mlp  f1=0.5630 auc=0.6844
+[    903s] B proto_service_state  seed2 dt4  f1=0.5412 auc=0.7168
+[    903s] === experiment C
+[    907s] C prev=0.488 xgb  none   seed0 rec=0.816 fpr=0.0528 prec@1%=0.135 (4s)
+[    911s] C prev=0.488 xgb  weight seed0 rec=0.807 fpr=0.0483 prec@1%=0.144 (4s)
+[    914s] C prev=0.488 xgb  under  seed0 rec=0.815 fpr=0.0477 prec@1%=0.147 (3s)
+[    921s] C prev=0.488 mlp  none   seed0 rec=0.786 fpr=0.0456 prec@1%=0.148 (7s)
+[    928s] C prev=0.488 mlp  weight seed0 rec=0.793 fpr=0.0467 prec@1%=0.146 (8s)
+[    935s] C prev=0.488 mlp  under  seed0 rec=0.801 fpr=0.0448 prec@1%=0.153 (7s)
+[    937s] C prev=0.100 xgb  none   seed0 rec=0.815 fpr=0.0467 prec@1%=0.150 (1s)
+[    939s] C prev=0.100 xgb  weight seed0 rec=0.798 fpr=0.0466 prec@1%=0.147 (2s)
+[    939s] C prev=0.100 xgb  under  seed0 rec=0.770 fpr=0.0362 prec@1%=0.177 (0s)
+[    943s] C prev=0.100 mlp  none   seed0 rec=0.771 fpr=0.0502 prec@1%=0.134 (4s)
+[    947s] C prev=0.100 mlp  weight seed0 rec=0.747 fpr=0.0399 prec@1%=0.159 (4s)
+[    948s] C prev=0.100 mlp  under  seed0 rec=0.640 fpr=0.0406 prec@1%=0.137 (0s)
+[    948s] C prev=0.010 xgb  none   seed0 rec=0.751 fpr=0.0295 prec@1%=0.204 (0s)
+[    948s] C prev=0.010 xgb  weight seed0 rec=0.683 fpr=0.0336 prec@1%=0.170 (0s)
+[    949s] C prev=0.010 xgb  under  seed0 rec=0.575 fpr=0.0339 prec@1%=0.146 (0s)
+[    951s] C prev=0.010 mlp  none   seed0 rec=0.636 fpr=0.0371 prec@1%=0.148 (2s)
+[    952s] C prev=0.010 mlp  weight seed0 rec=0.557 fpr=0.0351 prec@1%=0.138 (1s)
+[    952s] C prev=0.010 mlp  under  seed0 rec=0.487 fpr=0.0350 prec@1%=0.123 (0s)
+[    956s] C prev=0.488 xgb  none   seed1 rec=0.820 fpr=0.0537 prec@1%=0.134 (4s)
+[    960s] C prev=0.488 xgb  weight seed1 rec=0.817 fpr=0.0523 prec@1%=0.136 (4s)
+[    964s] C prev=0.488 xgb  under  seed1 rec=0.815 fpr=0.0490 prec@1%=0.144 (4s)
+[    972s] C prev=0.488 mlp  none   seed1 rec=0.801 fpr=0.0469 prec@1%=0.147 (8s)
+[    978s] C prev=0.488 mlp  weight seed1 rec=0.791 fpr=0.0413 prec@1%=0.162 (6s)
+[    986s] C prev=0.488 mlp  under  seed1 rec=0.796 fpr=0.0494 prec@1%=0.140 (8s)
+[    987s] C prev=0.100 xgb  none   seed1 rec=0.784 fpr=0.0376 prec@1%=0.174 (1s)
+[    989s] C prev=0.100 xgb  weight seed1 rec=0.775 fpr=0.0331 prec@1%=0.191 (1s)
+[    989s] C prev=0.100 xgb  under  seed1 rec=0.718 fpr=0.0275 prec@1%=0.209 (0s)
+[    993s] C prev=0.100 mlp  none   seed1 rec=0.745 fpr=0.0367 prec@1%=0.170 (4s)
+[    996s] C prev=0.100 mlp  weight seed1 rec=0.735 fpr=0.0314 prec@1%=0.191 (3s)
+[    997s] C prev=0.100 mlp  under  seed1 rec=0.594 fpr=0.0261 prec@1%=0.187 (0s)
+[    997s] C prev=0.010 xgb  none   seed1 rec=0.733 fpr=0.0270 prec@1%=0.215 (1s)
+[    998s] C prev=0.010 xgb  weight seed1 rec=0.683 fpr=0.0255 prec@1%=0.213 (1s)
+[    998s] C prev=0.010 xgb  under  seed1 rec=0.542 fpr=0.0247 prec@1%=0.182 (0s)
+[   1002s] C prev=0.010 mlp  none   seed1 rec=0.657 fpr=0.0335 prec@1%=0.166 (3s)
+[   1004s] C prev=0.010 mlp  weight seed1 rec=0.624 fpr=0.0340 prec@1%=0.157 (2s)
+[   1004s] C prev=0.010 mlp  under  seed1 rec=0.493 fpr=0.0303 prec@1%=0.141 (0s)
+[   1007s] C prev=0.488 xgb  none   seed2 rec=0.807 fpr=0.0487 prec@1%=0.143 (3s)
+[   1011s] C prev=0.488 xgb  weight seed2 rec=0.802 fpr=0.0463 prec@1%=0.149 (3s)
+[   1014s] C prev=0.488 xgb  under  seed2 rec=0.802 fpr=0.0485 prec@1%=0.143 (4s)
+[   1022s] C prev=0.488 mlp  none   seed2 rec=0.772 fpr=0.0420 prec@1%=0.157 (7s)
+[   1030s] C prev=0.488 mlp  weight seed2 rec=0.785 fpr=0.0433 prec@1%=0.155 (8s)
+[   1038s] C prev=0.488 mlp  under  seed2 rec=0.806 fpr=0.0455 prec@1%=0.152 (8s)
+[   1039s] C prev=0.100 xgb  none   seed2 rec=0.789 fpr=0.0386 prec@1%=0.171 (2s)
+[   1041s] C prev=0.100 xgb  weight seed2 rec=0.778 fpr=0.0364 prec@1%=0.178 (1s)
+[   1041s] C prev=0.100 xgb  under  seed2 rec=0.736 fpr=0.0255 prec@1%=0.226 (0s)
+[   1045s] C prev=0.100 mlp  none   seed2 rec=0.740 fpr=0.0371 prec@1%=0.168 (4s)
+[   1048s] C prev=0.100 mlp  weight seed2 rec=0.712 fpr=0.0314 prec@1%=0.187 (4s)
+[   1049s] C prev=0.100 mlp  under  seed2 rec=0.667 fpr=0.0361 prec@1%=0.157 (1s)
+[   1050s] C prev=0.010 xgb  none   seed2 rec=0.767 fpr=0.0255 prec@1%=0.233 (1s)
+[   1050s] C prev=0.010 xgb  weight seed2 rec=0.694 fpr=0.0289 prec@1%=0.195 (0s)
+[   1050s] C prev=0.010 xgb  under  seed2 rec=0.569 fpr=0.0219 prec@1%=0.208 (0s)
+[   1053s] C prev=0.010 mlp  none   seed2 rec=0.646 fpr=0.0359 prec@1%=0.154 (3s)
+[   1054s] C prev=0.010 mlp  weight seed2 rec=0.567 fpr=0.0307 prec@1%=0.157 (1s)
+[   1054s] C prev=0.010 mlp  under  seed2 rec=0.348 fpr=0.0313 prec@1%=0.101 (0s)
+[   1054s] done
+[     4s] search xgb  trial  0 val PR-AUC=0.9857 best=0.9857
+[     8s] search xgb  trial  1 val PR-AUC=0.9853 best=0.9857
+[    11s] search xgb  trial  2 val PR-AUC=0.9855 best=0.9857
+[    14s] search xgb  trial  3 val PR-AUC=0.9850 best=0.9857
+[    17s] search xgb  trial  4 val PR-AUC=0.9848 best=0.9857
+[    20s] search xgb  trial  5 val PR-AUC=0.9836 best=0.9857
+[    23s] search xgb  trial  6 val PR-AUC=0.9841 best=0.9857
+[    25s] search xgb  trial  7 val PR-AUC=0.9844 best=0.9857
+[    30s] search xgb  trial  8 val PR-AUC=0.9848 best=0.9857
+[    35s] search xgb  trial  9 val PR-AUC=0.9862 best=0.9862
+[    38s] search xgb  trial 10 val PR-AUC=0.9852 best=0.9862
+[    42s] search xgb  trial 11 val PR-AUC=0.9845 best=0.9862
+[    45s] search xgb  trial 12 val PR-AUC=0.9849 best=0.9862
+[    50s] search xgb  trial 13 val PR-AUC=0.9857 best=0.9862
+[    54s] search xgb  trial 14 val PR-AUC=0.9851 best=0.9862
+[    56s] search xgb  trial 15 val PR-AUC=0.9817 best=0.9862
+[    59s] search xgb  trial 16 val PR-AUC=0.9835 best=0.9862
+[    63s] search xgb  trial 17 val PR-AUC=0.9855 best=0.9862
+[    67s] search xgb  trial 18 val PR-AUC=0.9859 best=0.9862
+[    71s] search xgb  trial 19 val PR-AUC=0.9853 best=0.9862
+[    73s] search lgbm trial  0 val PR-AUC=0.9858 best=0.9858
+[    75s] search lgbm trial  1 val PR-AUC=0.9859 best=0.9859
+[    78s] search lgbm trial  2 val PR-AUC=0.9861 best=0.9861
+[    80s] search lgbm trial  3 val PR-AUC=0.9850 best=0.9861
+[    81s] search lgbm trial  4 val PR-AUC=0.9836 best=0.9861
+[    84s] search lgbm trial  5 val PR-AUC=0.9854 best=0.9861
+[    86s] search lgbm trial  6 val PR-AUC=0.9851 best=0.9861
+[    89s] search lgbm trial  7 val PR-AUC=0.9827 best=0.9861
+[    92s] search lgbm trial  8 val PR-AUC=0.9853 best=0.9861
+[    96s] search lgbm trial  9 val PR-AUC=0.9855 best=0.9861
+[   100s] search lgbm trial 10 val PR-AUC=0.9858 best=0.9861
+[   104s] search lgbm trial 11 val PR-AUC=0.9860 best=0.9861
+[   107s] search lgbm trial 12 val PR-AUC=0.9836 best=0.9861
+[   108s] search lgbm trial 13 val PR-AUC=0.9841 best=0.9861
+[   112s] search lgbm trial 14 val PR-AUC=0.9847 best=0.9861
+[   116s] search lgbm trial 15 val PR-AUC=0.9851 best=0.9861
+[   119s] search lgbm trial 16 val PR-AUC=0.9854 best=0.9861
+[   125s] search lgbm trial 17 val PR-AUC=0.9863 best=0.9863
+[   128s] search lgbm trial 18 val PR-AUC=0.9859 best=0.9863
+[   132s] search lgbm trial 19 val PR-AUC=0.9859 best=0.9863
+[   137s] search rf   trial  0 val PR-AUC=0.9837 best=0.9837
+[   146s] search rf   trial  1 val PR-AUC=0.9842 best=0.9842
+[   169s] search rf   trial  2 val PR-AUC=0.9845 best=0.9845
+[   184s] search rf   trial  3 val PR-AUC=0.9843 best=0.9845
+[   197s] search rf   trial  4 val PR-AUC=0.9847 best=0.9847
+[   208s] search rf   trial  5 val PR-AUC=0.9824 best=0.9847
+[   218s] search rf   trial  6 val PR-AUC=0.9842 best=0.9847
+[   250s] search rf   trial  7 val PR-AUC=0.9846 best=0.9847
+[   257s] search rf   trial  8 val PR-AUC=0.9823 best=0.9847
+[   276s] search rf   trial  9 val PR-AUC=0.9847 best=0.9847
+[   295s] search rf   trial 10 val PR-AUC=0.9821 best=0.9847
+[   311s] search rf   trial 11 val PR-AUC=0.9843 best=0.9847
+[   341s] search rf   trial 12 val PR-AUC=0.9844 best=0.9847
+[   350s] search rf   trial 13 val PR-AUC=0.9841 best=0.9847
+[   357s] search rf   trial 14 val PR-AUC=0.9844 best=0.9847
+[   371s] search rf   trial 15 val PR-AUC=0.9846 best=0.9847
+[   389s] search rf   trial 16 val PR-AUC=0.9849 best=0.9849
+[   402s] search rf   trial 17 val PR-AUC=0.9845 best=0.9849
+[   433s] search rf   trial 18 val PR-AUC=0.9843 best=0.9849
+[   465s] search rf   trial 19 val PR-AUC=0.9846 best=0.9849
+[   473s] search mlp  trial  0 val PR-AUC=0.9798 best=0.9798
+[   477s] search mlp  trial  1 val PR-AUC=0.9772 best=0.9798
+[   500s] search mlp  trial  2 val PR-AUC=0.9805 best=0.9805
+[   503s] search mlp  trial  3 val PR-AUC=0.9781 best=0.9805
+[   509s] search mlp  trial  4 val PR-AUC=0.9798 best=0.9805
+[   518s] search mlp  trial  5 val PR-AUC=0.9787 best=0.9805
+[   527s] search mlp  trial  6 val PR-AUC=0.9802 best=0.9805
+[   540s] search mlp  trial  7 val PR-AUC=0.9802 best=0.9805
+[   548s] search mlp  trial  8 val PR-AUC=0.9798 best=0.9805
+[   555s] search mlp  trial  9 val PR-AUC=0.9801 best=0.9805
+[   560s] search mlp  trial 10 val PR-AUC=0.9783 best=0.9805
+[   564s] search mlp  trial 11 val PR-AUC=0.9784 best=0.9805
+[   579s] search mlp  trial 12 val PR-AUC=0.9803 best=0.9805
+[   594s] search mlp  trial 13 val PR-AUC=0.9800 best=0.9805
+[   604s] search mlp  trial 14 val PR-AUC=0.9797 best=0.9805
+[   620s] search mlp  trial 15 val PR-AUC=0.9796 best=0.9805
+[   625s] search mlp  trial 16 val PR-AUC=0.9786 best=0.9805
+[   634s] search mlp  trial 17 val PR-AUC=0.9799 best=0.9805
+[   656s] search mlp  trial 18 val PR-AUC=0.9807 best=0.9807
+[   660s] search mlp  trial 19 val PR-AUC=0.9793 best=0.9807
+[   664s] final xgb  default seed0 auc=0.9659 recall=0.973 fpr=0.270
+[   669s] final xgb  tuned   seed0 auc=0.9677 recall=0.973 fpr=0.268
+[   672s] final lgbm default seed0 auc=0.9688 recall=0.974 fpr=0.274
+[   679s] final lgbm tuned   seed0 auc=0.9684 recall=0.972 fpr=0.262
+[   684s] final rf   default seed0 auc=0.9625 recall=0.985 fpr=0.309
+[   702s] final rf   tuned   seed0 auc=0.9649 recall=0.978 fpr=0.274
+[   708s] final mlp  default seed0 auc=0.9625 recall=0.986 fpr=0.344
+[   730s] final mlp  tuned   seed0 auc=0.9572 recall=0.956 fpr=0.276
+[   734s] final xgb  default seed1 auc=0.9662 recall=0.968 fpr=0.261
+[   739s] final xgb  tuned   seed1 auc=0.9687 recall=0.979 fpr=0.283
+[   742s] final lgbm default seed1 auc=0.9684 recall=0.967 fpr=0.247
+[   749s] final lgbm tuned   seed1 auc=0.9689 recall=0.973 fpr=0.262
+[   754s] final rf   default seed1 auc=0.9617 recall=0.978 fpr=0.278
+[   773s] final rf   tuned   seed1 auc=0.9650 recall=0.971 fpr=0.247
+[   780s] final mlp  default seed1 auc=0.9635 recall=0.959 fpr=0.258
+[   793s] final mlp  tuned   seed1 auc=0.9614 recall=0.980 fpr=0.340
+[   797s] final xgb  default seed2 auc=0.9655 recall=0.961 fpr=0.242
+[   802s] final xgb  tuned   seed2 auc=0.9678 recall=0.971 fpr=0.264
+[   804s] final lgbm default seed2 auc=0.9683 recall=0.966 fpr=0.244
+[   811s] final lgbm tuned   seed2 auc=0.9673 recall=0.960 fpr=0.234
+[   817s] final rf   default seed2 auc=0.9612 recall=0.974 fpr=0.267
+[   835s] final rf   tuned   seed2 auc=0.9642 recall=0.971 fpr=0.252
+[   843s] final mlp  default seed2 auc=0.9605 recall=0.958 fpr=0.280
+[   868s] final mlp  tuned   seed2 auc=0.9567 recall=0.960 fpr=0.315
+[   868s] done
+metric     fpr  recall  roc_auc
+model                          
+lgbm    0.2623  0.9719   0.9684
+mlp     0.2761  0.9555   0.9572
+rf      0.2738  0.9780   0.9649
+xgb     0.2684  0.9730   0.9677
+       a     b   metric  diff_mean      lo      hi  excludes_zero
+0    xgb   mlp  roc_auc     0.0105  0.0097  0.0114           True
+1    xgb   mlp   recall     0.0175  0.0146  0.0203           True
+2    xgb   mlp      fpr    -0.0076 -0.0105 -0.0047           True
+3   lgbm   mlp  roc_auc     0.0113  0.0104  0.0122           True
+4   lgbm   mlp   recall     0.0164  0.0136  0.0192           True
+5   lgbm   mlp      fpr    -0.0138 -0.0170 -0.0108           True
+6     rf   mlp  roc_auc     0.0077  0.0068  0.0087           True
+7     rf   mlp   recall     0.0225  0.0198  0.0254           True
+8     rf   mlp      fpr    -0.0022 -0.0051  0.0005          False
+9    xgb    rf  roc_auc     0.0028  0.0023  0.0033           True
+10   xgb    rf   recall    -0.0051 -0.0068 -0.0033           True
+11   xgb    rf      fpr    -0.0054 -0.0079 -0.0030           True
+12   xgb  lgbm  roc_auc    -0.0008 -0.0011 -0.0004           True
+13   xgb  lgbm   recall     0.0010 -0.0006  0.0025          False
+14   xgb  lgbm      fpr     0.0062  0.0042  0.0081           True
+metric     fpr  recall  roc_auc
+model                          
+lgbm    0.2735  0.9743   0.9688
+mlp     0.3439  0.9861   0.9625
+rf      0.3087  0.9847   0.9625
+xgb     0.2696  0.9725   0.9659
+       a     b   metric  diff_mean      lo      hi  excludes_zero
+0    xgb   mlp  roc_auc     0.0034  0.0026  0.0043           True
+1    xgb   mlp   recall    -0.0135 -0.0159 -0.0113           True
+2    xgb   mlp      fpr    -0.0742 -0.0775 -0.0711           True
+3   lgbm   mlp  roc_auc     0.0064  0.0055  0.0072           True
+4   lgbm   mlp   recall    -0.0118 -0.0142 -0.0097           True
+5   lgbm   mlp      fpr    -0.0703 -0.0735 -0.0672           True
+6     rf   mlp  roc_auc     0.0001 -0.0009  0.0010          False
+7     rf   mlp   recall    -0.0014 -0.0034  0.0007          False
+8     rf   mlp      fpr    -0.0351 -0.0381 -0.0322           True
+9    xgb    rf  roc_auc     0.0034  0.0026  0.0041           True
+10   xgb    rf   recall    -0.0122 -0.0142 -0.0102           True
+11   xgb    rf      fpr    -0.0391 -0.0419 -0.0365           True
+12   xgb  lgbm  roc_auc    -0.0029 -0.0034 -0.0025           True
+13   xgb  lgbm   recall    -0.0017 -0.0036  0.0002          False
+14   xgb  lgbm      fpr    -0.0039 -0.0062 -0.0016           True

@@ -1,0 +1,34 @@
+|--- sttl <= 61.00
+|   |--- sinpkt <= 0.00
+|   |   |--- ct_srv_src <= 1.50
+|   |   |   |--- class: 0
+|   |   |--- ct_srv_src >  1.50
+|   |   |   |--- xProt <= 38.50
+|   |   |   |   |--- class: 0
+|   |   |   |--- xProt >  38.50
+|   |   |   |   |--- class: 1
+|   |--- sinpkt >  0.00
+|   |   |--- class: 0
+|--- sttl >  61.00
+|   |--- ct_srv_dst <= 1.50
+|   |   |--- tcprtt <= 0.64
+|   |   |   |--- dbytes <= 1479.00
+|   |   |   |   |--- class: 1
+|   |   |   |--- dbytes >  1479.00
+|   |   |   |   |--- class: 1
+|   |   |--- tcprtt >  0.64
+|   |   |   |--- sbytes <= 1066.00
+|   |   |   |   |--- class: 0
+|   |   |   |--- sbytes >  1066.00
+|   |   |   |   |--- class: 1
+|   |--- ct_srv_dst >  1.50
+|   |   |--- ct_state_ttl <= 2.50
+|   |   |   |--- ct_dst_sport_ltm <= 2.50
+|   |   |   |   |--- class: 1
+|   |   |   |--- ct_dst_sport_ltm >  2.50
+|   |   |   |   |--- class: 1
+|   |   |--- ct_state_ttl >  2.50
+|   |   |   |--- sloss <= 0.50
+|   |   |   |   |--- class: 1
+|   |   |   |--- sloss >  0.50
+|   |   |   |   |--- class: 0
